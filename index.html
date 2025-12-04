@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Bonita</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="hero">
+        <h1>Bienvenido</h1>
+        <p>Este es un inicio simple, moderno y elegante.</p>
+        <a href="#" class="btn">Comenzar</a>
+    </header>
+
+    <section class="features">
+        <div class="card">
+            <h2>Diseño Moderno</h2>
+            <p>Interfaz limpia y visualmente agradable para cualquier proyecto.</p>
+        </div>
+        <div class="card">
+            <h2>Responsive</h2>
+            <p>Se adapta perfectamente a celulares, tablets y pantallas grandes.</p>
+        </div>
+        <div class="card">
+            <h2>Fácil de Editar</h2>
+            <p>La estructura está pensada para que puedas personalizarla rápido.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Mi Página. Todos los derechos reservados.</p>
+    </footer>
+
+    <style>
+        /* Fuente moderna */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    color: #333;
+}
+
+/* -------- Hero -------- */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #5a60ff, #8e44ad);
+    color: #fff;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: #fff;
+    color: #5a60ff;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #eee;
+}
+
+/* -------- Features -------- */
+.features {
+    display: flex;
+    gap: 20px;
+    padding: 50px 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #fff;
+    width: 300px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+}
+
+.card h2 {
+    margin-bottom: 10px;
+    color: #5a60ff;
+}
+
+/* -------- Footer -------- */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #e6e9ef;
+    margin-top: 40px;
+    color: #555;
+}
+
+    </style>
+
+</body>
+</html>
